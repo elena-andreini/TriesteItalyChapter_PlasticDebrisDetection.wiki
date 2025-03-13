@@ -16,7 +16,7 @@
 **Spatial Resolution:** [e.g., 10m]  
 **Temporal Coverage:** [e.g., specific dates or frequency]  
 **Geographic Coverage:** [e.g., specific regions like the Mediterranean or Italian seas]  
-**Labels/Annotations: ** 
+**Labels/Annotations:** 
 * **Type: **[e.g., polygon-wise, lines,  point-based .... ]  
 * **Classes:** [e.g., plastic debris, water, ships]  
 **Debris-Free Scenes:** [Yes/No]  
