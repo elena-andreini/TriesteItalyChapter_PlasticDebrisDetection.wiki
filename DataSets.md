@@ -17,10 +17,11 @@
 **Temporal Coverage:** [e.g., specific dates or frequency]  
 **Geographic Coverage:** [e.g., specific regions like the Mediterranean or Italian seas]  
 **Labels/Annotations:** 
-* **Type: **[e.g., polygon-wise, lines,  point-based .... ]  
-* **Classes:** [e.g., plastic debris, water, ships]  
+* **Type:**[e.g., polygon-wise, lines,  point-based .... ]  
+* **Classes:** [e.g., plastic debris, water, ships] 
+ 
 **Debris-Free Scenes:** [Yes/No]  
-**Relevance to Project: ** 
+**Relevance to Project:**   
 [Explain why this dataset is useful for detecting plastic debris in oceans]  
 **Access:**  
 [Provide a link or instructions to access the dataset]  
