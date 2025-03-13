@@ -9,8 +9,8 @@
 **Data Type:** [e.g., imagery, annotations, or both]  
 **Imagery Level:** [e.g., Level-1C (TOA), Level-2A (BOA)]  
 **Atmospheric Correction:**  
-- **Applied:** [Yes/No]  
-- **Algorithm:** [e.g., Sen2COR, ACOLITE, or none]  
+-**Applied:** [Yes/No]  
+-**Algorithm:** [e.g., Sen2COR, ACOLITE, or none]  
 **Bands :** [e.g. all bands except B10]  
 **Spatial Resolution:** [e.g., 10m]  
 **Temporal Coverage:** [e.g., specific dates or frequency]  
