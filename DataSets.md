@@ -22,9 +22,9 @@
 **Debris-Free Scenes:** [Yes/No]  
 **Relevance to Project: ** 
 [Explain why this dataset is useful for detecting plastic debris in oceans]  
-**Access:  **
+**Access:**  
 [Provide a link or instructions to access the dataset]  
-**Additional Notes: ** 
+**Additional Notes:**   
 [Optional: Include details like preprocessing already applied, data quality issues, or usage restrictions]  
 **Next Steps:**  
 [Document any additional steps required to prepare the dataset for use in the project, such as downloading imagery or applying further corrections]
