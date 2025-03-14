@@ -25,7 +25,7 @@ Marine Debris Archive (MARIDA) is a marine debris-oriented dataset on Sentinel-2
 **Relevance to Project:**   
 [Explain why this dataset is useful for detecting plastic debris in oceans]  
 **Access:**  
-[Provide a link or instructions to access the dataset]  
+https://source.coop/ntua/marida
 **Additional Notes:**   
 [Optional: Include details like preprocessing already applied, data quality issues, or usage restrictions]  
 **Next Steps:**  
