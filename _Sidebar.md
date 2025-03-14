@@ -1,10 +1,4 @@
-Since you're using GitHub, you can achieve the blue clickable links by using Markdown heading links and a Table of Contents.
-
-1️⃣ Use Proper Headings
-
-GitHub automatically generates clickable section links if you use # for headings. Update your Markdown file like this:
-
-# Dataset Minicard: NASA Marine Debris Dataset
+Since you're using GitHub, you can achieve the blue clickable links by using Markdown heading links and a Table of
 
 ## Dataset Name
 **NASA Marine Debris Dataset**  
