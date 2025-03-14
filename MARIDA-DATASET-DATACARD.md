@@ -6,7 +6,7 @@
 Marine Debris Archive (MARIDA) is a marine debris-oriented dataset on Sentinel-2 satellite images. It also includes various sea features (clear & turbid water, waves, etc.) and floating materials (Sargassum macroalgae, ships, natural organic material, etc) that co-exist. MARIDA is primarily focused on the weakly supervised pixel-level semantic segmentation task.
 
 ### Key Characteristics:  
-**Satellite Mission:** Sentinel-2
+**Satellite Mission:** Sentinel-2                                                          
 **Data Type:** [e.g., imagery, annotations, or both]  
 **Imagery Level:** [e.g., Level-1C (TOA), Level-2A (BOA)]  
 **Atmospheric Correction:**  
