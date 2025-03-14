@@ -1,5 +1,3 @@
-Since you're using GitHub, you can achieve the blue clickable links by using Markdown heading links and a Table of
-
 ## Dataset Name
 **NASA Marine Debris Dataset**  
 
