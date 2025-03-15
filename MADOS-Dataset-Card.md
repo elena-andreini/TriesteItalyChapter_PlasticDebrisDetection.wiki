@@ -16,7 +16,7 @@ The MADOS dataset is a multi-class marine pollution dataset designed for detecti
 * **Applied:** Yes 
 * **Algorithm:** ACOLITE
   
-**Bands :** L1C data has 13 bands while L2A data has 12 bands
+**Bands :** All bands except B10
 
 **Spatial Resolution:** 60m (B1, B9), 10m (B2, B3, B4, B8), 20m (B5, B6, B7, B8A, B11, B12)
 
