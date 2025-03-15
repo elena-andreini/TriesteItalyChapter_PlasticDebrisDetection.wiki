@@ -22,7 +22,19 @@ Marine Debris Archive (MARIDA) is a marine debris-oriented dataset on Sentinel-2
 
 **Temporal Coverage:** 2015-2021
 
-**Geographic Coverage:** Global, with a strong focus on the Mediterranean Sea and Italian coastline 
+**Geographic Coverage:** Global including : 
+* C.America/Guatemala (Sentinel-2 tile 16PCC)
+* C.America Honduras (Sentinel-2 tiles 16PEC, 16QED)
+* N.America/S.Domingo (Sentinel-2 tiles 19QDA)
+* N.America/Haiti (Sentinel-2 tiles 18QWF/QYF, QYG)
+* Asia/Indonesia (Sentinel-2 tiles 50LLR)
+* Asia/Vietnam (Sentinel-2 tile 48PZC)
+* Asia/Philippines (Sentinel-2 tile 51PTS)
+* Europe/Scotland (Sentinel-2 tile 30VWH)
+* Africa/South Africa (Sentinel-2 tile 36JUN)
+* Asia/South Korea (Sentinel-2 tile 52SDD)
+* Asia/Indonesia (Sentinel-2 tile 48MXU/MYU)
+* Asia/China (Sentinel-2 tile 51RVQ)
 
 **Labels/Annotations:** 
 * **Type:** Pixel-wise segmentation
