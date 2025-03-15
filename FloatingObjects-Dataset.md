@@ -6,6 +6,8 @@ FloatingObjects Dataset
 ### Description:  
 The FloatingObjects dataset is a specialized collection of Sentinel-2 satellite images focused on detecting and categorizing floating objects in marine environments, including plastic debris, seaweed, and organic matter. The dataset supports machine learning applications aimed at distinguishing floating plastics from other materials and improving the accuracy of marine pollution monitoring.
 
+### Paper : https://doi.org/10.5194/isprs-annals-V-3-2021-285-2021
+
 ### Key Characteristics:  
 **Satellite Mission:** Sentinel-2                                                          
 **Data Type:** RGB imagery from Sentinel-2 satellites
