@@ -10,7 +10,7 @@ Marine Debris Archive (MARIDA) is a marine debris-oriented dataset on Sentinel-2
 **Satellite Mission:** Sentinel-2                                                          
 **Data Type:** The MARIDA dataset primarily uses GeoTiff format for storing the satellite imagery patches and their corresponding masks
 
-**Imagery Level:** Level-1C and Level-2A
+**Imagery Level:** Level-1C
 
 **Atmospheric Correction:**  
 * **Applied:** Yes 
