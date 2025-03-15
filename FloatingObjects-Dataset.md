@@ -31,7 +31,7 @@ The FloatingObjects dataset is a specialized collection of Sentinel-2 satellite 
 
 **Labels/Annotations:** 
 * **Type:** LineString geometries in shapefiles
-* **Classes:** 
+* **Classes:** Floating Object, which can include 
   1. Plastic debris
   1. Natural floating objects (wood, algae, seaweed, foam, organic materials)
   1. Boats & vessels
