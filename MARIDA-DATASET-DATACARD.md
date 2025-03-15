@@ -4,41 +4,48 @@
 MARIDA (MARIne Debris Archive)
  
 ### Description:  
-Marine Debris Archive (MARIDA) is a marine debris-oriented dataset on Sentinel-2 satellite images. It also includes various sea features (clear & turbid water, waves, etc.) and floating materials (Sargassum macroalgae, ships, natural organic material, etc) that co-exist. MARIDA is primarily focused on the weakly supervised pixel-level semantic segmentation task.
+Marine Debris Archive (MARIDA) is a marine debris-oriented dataset on Sentinel-2 satellite images. It also includes various sea features (clear & turbid water, waves, etc.) and floating materials (Sargassum macroalgae, ships, natural organic material, etc) that co-exist. MARIDA is primarily focused on the weakly supervised pixel-level semantic segmentation task. The dataset provides pixel-wise segmentation for various marine objects and covers a broad temporal range, making it one of the most comprehensive datasets for floating plastic debris detection.
 
 ### Key Characteristics:  
 **Satellite Mission:** Sentinel-2                                                          
 **Data Type:** The MARIDA dataset primarily uses GeoTiff format for storing the satellite imagery patches and their corresponding masks
+
 **Imagery Level:** Level-1C and Level-2A
+
 **Atmospheric Correction:**  
 * **Applied:** Yes 
 * **Algorithm:** ACOLITE
   
 **Bands :** 11 Spectral Bands (B1, B2-B7, B8, B8A, B11, B12) are used. B9 and B10 are not used 
+
 **Spatial Resolution:** 60m (B1), 10m (B2, B3, B4, B8), 20m (B5, B6, B7, B8A, B11, B12) 
+
 **Temporal Coverage:** 2015-2021
+
 **Geographic Coverage:** Global, with a strong focus on the Mediterranean Sea and Italian coastline 
+
 **Labels/Annotations:** 
 * **Type:** Pixel-wise segmentation
 * **Classes:** 
-1. Marine Debris: This is the primary focus of the dataset, encompassing various types of floating debris.
-1. Sargassum macroalgae: A type of seaweed that can be mistaken for debris.
-1. Ships: Distinguishing vessels from other features.
-1. Natural Organic Material: Other organic matter that can float on the surface.
-1. Waves: Sea surface disturbances.
-1. Wakes: Disturbances left by ships or other vessels.
-1. Foam: Created by waves and other surface activity.
-1. Dissimilar water types: Includes clear, turbid, sediment-laden, and shallow water.
-1. Clouds: Distinguishing cloud cover from other features.
+   1. Marine Debris: This is the primary focus of the dataset, encompassing various types of floating debris.
+   1. Sargassum macroalgae: A type of seaweed that can be mistaken for debris.
+   1. Ships: Distinguishing vessels from other features.
+   1. Natural Organic Material: Other organic matter that can float on the surface.
+   1. Waves: Sea surface disturbances.
+   1. Wakes: Disturbances left by ships or other vessels.
+   1. Foam: Created by waves and other surface activity.
+   1. Dissimilar water types: Includes clear, turbid, sediment-laden, and shallow water.
+   1. Clouds: Distinguishing cloud cover from other features.
 
 **Debris-Free Scenes:** Yes
+
 **Relevance to Project:**   
-1. It provides high-resolution Sentinel-2 imagery with detailed pixel-wise annotations, allowing for accurate plastic debris detection.
-1. The dataset covers the Mediterranean region, including the Italian coastline, aligning with your project's geographic focus.
-1. It includes both debris-free and polluted scenes, enabling robust training of machine learning models to distinguish between plastic debris and other floating materials.
-1. MARIDA integrates varied marine conditions (turbidity levels, seasonal variations, atmospheric changes), making it ideal for developing generalizable models.
-1. Supports validation of index-based methods (e.g., NDPI, FDI, floating debris indices) and deep learning models.
-1. Facilitates comparisons between remote sensing techniques and in-situ observations, which can enhance detection accuracy in satellite-based monitoring.
+  1. It provides high-resolution Sentinel-2 imagery with detailed pixel-wise annotations, allowing for accurate plastic debris detection.
+  1. The dataset covers the Mediterranean region, including the Italian coastline, aligning with your project's geographic focus.
+  1. It includes both debris-free and polluted scenes, enabling robust training of machine learning models to distinguish between plastic debris and other floating materials.
+  1. MARIDA integrates varied marine conditions (turbidity levels, seasonal variations, atmospheric changes), making it ideal for developing generalizable models.
+  1. Supports validation of index-based methods (e.g., NDPI, FDI, floating debris indices) and deep learning models.
+  1. Facilitates comparisons between remote sensing techniques and in-situ observations, which can enhance detection accuracy in satellite-based monitoring.
 
 **Access:**  https://source.coop/ntua/marida       
                                  
