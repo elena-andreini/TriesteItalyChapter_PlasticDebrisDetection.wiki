@@ -53,7 +53,6 @@ Marine Debris Archive (MARIDA) is a marine debris-oriented dataset on Sentinel-2
 
 **Relevance to Project:**   
   1. It provides high-resolution Sentinel-2 imagery with detailed pixel-wise annotations, allowing for accurate plastic debris detection.
-  1. The dataset covers the Mediterranean region, including the Italian coastline, aligning with your project's geographic focus.
   1. It includes both debris-free and polluted scenes, enabling robust training of machine learning models to distinguish between plastic debris and other floating materials.
   1. MARIDA integrates varied marine conditions (turbidity levels, seasonal variations, atmospheric changes), making it ideal for developing generalizable models.
   1. Supports validation of index-based methods (e.g., NDPI, FDI, floating debris indices) and deep learning models.
@@ -68,6 +67,5 @@ Marine Debris Archive (MARIDA) is a marine debris-oriented dataset on Sentinel-2
 1. One of the largest marine debris datasets for Sentinel-2 imagery, with extensive annotations. 
 
 **Next Steps:**  
-1. Download relevant Mediterranean scenes for training and testing.
 1. Filter data specifically for plastic debris classification.
 1. Apply preprocessing techniques such as cloud masking, spectral filtering, and re-projection.
