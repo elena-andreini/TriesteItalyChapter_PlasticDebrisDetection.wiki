@@ -49,6 +49,9 @@ Marine Debris Archive (MARIDA) is a marine debris-oriented dataset on Sentinel-2
    1. Dissimilar water types: Includes clear, turbid, sediment-laden, and shallow water.
    1. Clouds: Distinguishing cloud cover from other features.
 
+(1: 'Marine Debris', 2: 'Dense Sargassum', 3: 'Sparse Sargassum', 4: 'Natural Organic Material', 5: 'Ship', 6: 'Clouds', 7: 'Marine Water', 
+8: 'Sediment-Laden Water', 9: 'Foam', 10: 'Turbid Water', 11: 'Shallow Water', 12: 'Waves', 13: 'Cloud Shadows, 14: 'Wakes', 15: 'Mixed Water)
+
 **Debris-Free Scenes:** Yes
 
 **Relevance to Project:**   
