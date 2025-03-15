@@ -10,7 +10,7 @@ The FloatingObjects dataset is a specialized collection of Sentinel-2 satellite 
 
 ### Key Characteristics:  
 **Satellite Mission:** Sentinel-2                                                          
-**Data Type:** RGB imagery from Sentinel-2 satellites
+**Data Type:** Multispectral imagery from Sentinel-2 satellites
 
 **Imagery Level:** Level-1C and Level-2A
 
@@ -30,7 +30,7 @@ The FloatingObjects dataset is a specialized collection of Sentinel-2 satellite 
 **Geographic Coverage:** Covers Geographically diverse regions from North America, South America, East Africa, Europe, Egypt, also including Mediterranean Sea.
 
 **Labels/Annotations:** 
-* **Type:** Polygon-wise & pixel-level segmentation
+* **Type:** LineString geometries in shapefiles
 * **Classes:** 
   1. Plastic debris
   1. Natural floating objects (wood, algae, seaweed, foam, organic materials)
