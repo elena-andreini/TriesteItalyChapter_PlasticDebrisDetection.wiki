@@ -34,11 +34,11 @@ The FloatingObjects dataset is a specialized collection of Sentinel-2 satellite 
 * **Classes:** 
 Floating Object (1 class) 
 
-**Debris-Free Scenes:** Yes
+**Debris-Free Scenes:** No
 
 **Relevance to Project:**   
-1. Directly supports plastic debris detection in the Mediterranean & Italian seas
-1. Rich annotations for distinguishing plastic debris from natural materials
+
+1. Include a scene with the Venice area (Italy)
 1. High-resolution Sentinel-2 spectral data for machine learning model training
 1. Multi-seasonal coverage allows for analysis of seasonal plastic accumulation
 
@@ -47,11 +47,10 @@ Floating Object (1 class)
 **Additional Notes:**   
 1. Includes various marine environments (coastal, offshore, open sea).
 1. The dataset is suitable for training deep learning models (CNNs, U-Nets, transformers) for segmentation.
-1. Can be used to develop custom spectral indices (NDPI, IndexMP, FDI) for plastic detection.
-1. Provides labeled masks, making it useful for supervised classification tasks.
+1. The labels in the form of coarse hand-annotated lines contain some inherent noise
 
 **Next Steps:**  
-1. Download & Preprocess Sentinel-2 images for your specific regions of interest.
-1. Filter and select plastic debris samples for model training.
-1. Apply spectral band combinations & indices (NDPI, FDI, IndexMP) for classification.
+1. Download the Data Set.
+1. Split the included Sentinel-2 imagery in small patches
+1. Raster shapefile to produce binary masks
 
