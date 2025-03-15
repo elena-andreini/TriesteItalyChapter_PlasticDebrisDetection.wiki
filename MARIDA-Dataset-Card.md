@@ -1,4 +1,4 @@
-## MARIDA DATASET DATACARD 
+## MARIDA Dataset Card
 
 ### Dataset Name:  
 MARIDA (MARIne Debris Archive)
