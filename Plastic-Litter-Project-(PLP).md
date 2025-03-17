@@ -15,7 +15,8 @@ Applied: Yes
 
 ## Algorithm: ACOLITE (version 20190326.0)
 
-## Bands: The study primarily used the 10-meter resolution bands (RGB and NIR: B2, B3, B4, B8). The 20-meter and 60-meter bands were not used due to the small size of the targets.
+## Bands: 
+The study primarily used the 10-meter resolution bands (RGB and NIR: B2, B3, B4, B8). The 20-meter and 60-meter bands were not used due to the small size of the targets.
 
 ## Spatial Resolution:
 
