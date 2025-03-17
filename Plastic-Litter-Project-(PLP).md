@@ -1,3 +1,5 @@
+Discripation: Remote Sensing of Sea Surface Artificial Floating Plastic Targets with Sentinel-2 and Unmanned Aerial Systems (Plastic Litter Project 2019)", focuses on detecting floating marine plastics using remote sensing technologies, specifically Sentinel-2 satellite imagery and Unmanned Aerial Systems (UAS). The study is part of the Plastic Litter Project (PLP), which aims to understand the spectral behavior of floating plastics and develop methods for detecting them in marine environments
+
 Satellite Mission: Sentinel-2
 Data Type: Imagery
 Imagery Level:
