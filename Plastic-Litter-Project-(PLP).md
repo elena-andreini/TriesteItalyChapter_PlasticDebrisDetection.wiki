@@ -1,9 +1,9 @@
 ### Discripation:
  Remote Sensing of Sea Surface Artificial Floating Plastic Targets with Sentinel-2 and Unmanned Aerial Systems (Plastic Litter Project 2019)", focuses on detecting floating marine plastics using remote sensing technologies, specifically Sentinel-2 satellite imagery and Unmanned Aerial Systems (UAS). The study is part of the Plastic Litter Project (PLP), which aims to understand the spectral behavior of floating plastics and develop methods for detecting them in marine environments
 
-##Satellite Mission: Sentinel-2
-##Data Type: Imagery
-##Imagery Level:
+## Satellite Mission: Sentinel-2
+## Data Type: Imagery
+## Imagery Level:
 
 Level-1C (Top-of-Atmosphere reflectance, TOA)
 
@@ -13,36 +13,36 @@ Atmospheric Correction:
 
 Applied: Yes
 
-##Algorithm: ACOLITE (version 20190326.0)
+## Algorithm: ACOLITE (version 20190326.0)
 
-##Bands: The study primarily used the 10-meter resolution bands (RGB and NIR: B2, B3, B4, B8). The 20-meter and 60-meter bands were not used due to the small size of the targets.
+## Bands: The study primarily used the 10-meter resolution bands (RGB and NIR: B2, B3, B4, B8). The 20-meter and 60-meter bands were not used due to the small size of the targets.
 
-##Spatial Resolution:
+## Spatial Resolution:
 
 10 meters for RGB and NIR bands (B2, B3, B4, B8)
 
 20 meters for other bands (not used in this study)
 
-##Temporal Coverage:
+## Temporal Coverage:
 
 The study was conducted over a two-month period (May–June 2019), with 13 scheduled Sentinel-2 acquisition dates.
 
 Due to weather conditions (clouds, high winds), only 5 usable Sentinel-2 images were captured during the experiment.
 
-###Geographic Coverage:
+### Geographic Coverage:
 
 The study area was located in the coastal waters of Lesvos Island, Greece, near Tsamakia Beach in Mytilene.
 
 The targets were deployed in open water conditions, above seagrass meadows (Posidonia oceanica), to minimize seafloor reflectance.
 
-##Labels/Annotations:
+## Labels/Annotations:
 Type:
 
 Pixel-wise annotations based on UAS imagery.
 
 The percentage of plastic coverage in each Sentinel-2 pixel was calculated using object-based image analysis in eCognition Developer 9.5.1 software.
 
-###Classes:
+### Classes:
 
 Plastic debris (PET bottles, plastic bags, and natural debris like reeds).
 
@@ -61,7 +61,7 @@ The combination of Sentinel-2 imagery and UAS data allows for the validation of 
 
 The study demonstrates the potential of using multispectral satellite data to detect plastics, even at low coverage levels (e.g., 25% PET abundance in a pixel).
 
-##Access:
+## Access:
 The dataset used in this study is available for download from the University of the Aegean's Marine Remote Sensing Group webpage: http://mrsg.aegean.gr/.
 
 It is also available on the ZENODO database: https://doi.org/10.5281/zenodo.3752719.
@@ -79,7 +79,7 @@ Point vectors with percentage plastic presence for each Sentinel-2 pixel (in ESR
 Additional Notes:
 Preprocessing: The Sentinel-2 data was atmospherically corrected using ACOLITE, which also performed sun glint removal and cloud masking.
 
-Data Quality Issues:
+## Data Quality Issues:
 
 Sun glint and cloud cover were significant challenges, reducing the number of usable images.
 
