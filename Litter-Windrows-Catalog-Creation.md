@@ -2,7 +2,7 @@
 
 The code is designed to run on Kaggle, where the datasets containing imagery for selected regions from
 the Windrows Litter Catalog dataset can be added as input to the notebook.  
-Datasets added as input to a kaggle notebook are automatically available in the read-only /kaggle/input folders 
+Datasets added as input to a kaggle notebook are automatically available in the read-only /kaggle/input folder
 and do not reduce the space available in the /kaggle/working directory (around 20 GB) reserved to the user.  
 **Note:**  in the following the term _tile_ is used to refer to the 110KMx110KM region covered by a Sentinel-2 L1C SAFE file.  
 
