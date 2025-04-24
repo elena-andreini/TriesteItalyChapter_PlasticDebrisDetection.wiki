@@ -1,4 +1,5 @@
-# Complete pipeline 
+## Pipeline Description
+
 The code is designed to run on Kaggle, where the datasets containing imagery for selected regions from
 the Windrows Litter Catalog dataset can be added as input to the notebook.  
 Datasets added as input to a kaggle notebook are automatically available in the read-only /kaggle/input folders 
