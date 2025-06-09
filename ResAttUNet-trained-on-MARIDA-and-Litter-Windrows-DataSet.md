@@ -205,11 +205,12 @@ VSCP Augmentation:
 - Reproducibility: despite seeding, currently GPU computations are not deterministic, hence complete reproducibility is not guaranteed
 - Evaluation Metrics: Includes debris-specific IoU for performance assessment on imbalanced data.
 ### 4. Usage
-####4.1. Setup
+#### 4.1. Setup
 - Install dependencies (rasterio, torch, etc.).
 - Download MARIDA and LR datasets via kagglehub.
 - Place precomputed statistics and CSV files in /kaggle/working/.
-bash```
+
+```
 MARIDA_path = '/kaggle/input/marida-marine-debrish-dataset'
 LR_splits_path = '/kaggle/input/litter-windrows-patches/binary_splits'
 ```
