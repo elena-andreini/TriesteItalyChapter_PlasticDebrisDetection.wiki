@@ -43,8 +43,6 @@ set_seed(seed=42)
 - Function: compute_invalid_pixels
     - Purpose: Identifies images with invalid pixels (NaNs, negative values, or values > 1) and creates filtered DataFrames (marida_df_F, lr_df_F, etc.).
 - After first usage the output is saved to CSV files. Then the code loads precomputed invalid pixel statistics from such CSV files (e.g., marida_df_invalid_info.csv) to exclude problematic images.
-python
-
 ```
 marida_df = create_marida_df(MARIDA_path)
 marida_df_invalid = pd.read_csv('/kaggle/working/marida_df_invalid_info.csv')
@@ -60,6 +58,7 @@ marida_df_F = marida_df.drop(marida_df_invalid[marida_df_invalid['nan pixels'] >
 - LR: Samples debris pixels with a background-to-debris ratio (LR_ratio).
     - Purpose: Computes effective class distribution (class_distribution) to weight the loss function, addressing class imbalance.
 ```
+- An effective ratio is computes as the weighted mean of the MARIDA and LR ratio, yielding the following class distribution
 class_distribution = np.array([1 - effective_ratio, effective_ratio])
 ```
 ### 2.3. Data Preprocessing
