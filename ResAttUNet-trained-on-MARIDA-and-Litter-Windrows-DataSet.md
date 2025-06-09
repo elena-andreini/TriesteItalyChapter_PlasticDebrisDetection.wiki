@@ -55,10 +55,10 @@ marida_df_F = marida_df.drop(marida_df_invalid[marida_df_invalid['nan pixels'] >
 
 ### Class Distribution:
 - MARIDA: Maps classes [1, 2, 3, 4, 9] (marine debris, dense sargassum, sparse sargassum, organic material, foam) to debris, yielding a debris fraction of approximately 0.01186.
-- LR: Samples debris pixels with a background-to-debris ratio (LR_ratio).
-    - Purpose: Computes effective class distribution (class_distribution) to weight the loss function, addressing class imbalance.
+- LR: Sub-samples non-debris pixels with a debris-to-background ratio (LR_ratio).
+    - Purpose: control the debris/non-debris unbalance, heavily subsampling non-labeled pixels to consider as background
+- An effective ratio is computed as the weighted mean of the MARIDA and LR ratio, yielding the following class distribution
 ```
-- An effective ratio is computes as the weighted mean of the MARIDA and LR ratio, yielding the following class distribution
 class_distribution = np.array([1 - effective_ratio, effective_ratio])
 ```
 ### 2.3. Data Preprocessing
