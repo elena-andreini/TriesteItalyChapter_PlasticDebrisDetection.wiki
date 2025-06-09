@@ -221,7 +221,7 @@ LR_splits_path = '/kaggle/input/litter-windrows-patches/binary_splits'
 - Adjust selected_bands to use different Sentinel-2 bands.
 - Modify LR_ratio to change the background-to-debris sampling ratio.
 - Tune hyperparameters (e.g., batch_size, learning rate, patience) for better performance.
-###5. Limitations and Potential Improvements
+### 5. Limitations and Potential Improvements
 - Commented-Out Code: Enable VSCP augmentation or Pytorch Lightning for enhanced functionality.
 - Band Selection: Experiment with additional bands or derived indices (FDI, NDWI).
 - Scalability: Integrate Pytorch Lightning for efficient training and logging.
